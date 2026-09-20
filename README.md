@@ -41,9 +41,16 @@ dự án phân tích dữ liệu bán hàng của Superstore (Mỹ), tập trung
 ### Ship Mode theo vùng
 - Phân tích tỷ lệ sử dụng các hình thức giao hàng (Standard, Second class, same day) theo từng Region
 ### Thời gian giao hàng theo hàng
-- Tính thời gian giao trung biinhf Standard class
+- Tính thời gian giao trung bình Standard class
+### Discount ảnh hưởng đến lợi nhuận
+- Tính tương quan(correlation) giữa 'Discount' và 'Profit Margin'
+- Kết quả: Hệ số tương quan = **[điền số, VD: -0.65]** [diễn giải tuowg quan nghịch mạnh/trung bình/yếu]
+- Xác nhận insight từ Stage 2: các bang có mức discount trung bình cao thường đi kèm biên lợi nhuận thấp hoặc âm
+### Vùng cần ưu tiên cải thiện
+Kết hợp thời gian giao hàng chậm + lợi nhuận thấp, xác định được nhóm bang cần chú ý nhất:
+| Bang | Avg Shipping Days | Avg Discount | Profit Margin % |
 
-
+**Output:** `superstore_stage3_logistics.csv` — bảng tổng hợp chỉ số vận hành và lợi nhuận theo bang.
 # phân khúc khách hàng RFM
 phân loại các khách hoàng mua thường xuyên, mua gần đây, mua nhiều tiền hay là những khách hàng ít mua, mua 1 lần:
 - R = recency
