@@ -51,6 +51,18 @@ Kết hợp thời gian giao hàng chậm + lợi nhuận thấp, xác định �
 | Bang | Avg Shipping Days | Avg Discount | Profit Margin % |
 
 **Output:** `superstore_stage3_logistics.csv` — bảng tổng hợp chỉ số vận hành và lợi nhuận theo bang.
+
+## Stage 4: Category & Customer Profitability Analysis by Region
+
+### Sub-Category bán chạy & gây lỗ theo vùng
+- Phân tích doanh thu, lợi nhuận trung bình discount theo từng Category/Sub-Category, tách riêng theo Region
+- Top 3 Sub-Category bán chạy nhất mỗi vùng: [VD: "vùng West: Phones, Chairs, Binders"]
+- Sub-Category gây lỗ nặng nhất: **[VD: Tables]** - lỗ tổng cộng **[-11025.3801]**, mức discount trung bình **[0.37375%]**, tập chung chủ yếu ở vùng **[East]**
+
+### Lợi nhuận thực tế theo phân khúc khách hàng (RFM)
+- Tính lại lợi nhuận (Profit) thực tế của từng khách hàng, ghép với nhãn phân khúc RFM đã có ở Stage 2
+
+**Output:** `superstore_stage4_category.csv`, `profit_by_customer_segment.csv`
 # phân khúc khách hàng RFM
 phân loại các khách hoàng mua thường xuyên, mua gần đây, mua nhiều tiền hay là những khách hàng ít mua, mua 1 lần:
 - R = recency
